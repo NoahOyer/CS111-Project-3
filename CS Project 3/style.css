@@ -1,0 +1,91 @@
+/* Shared styles for all four pages */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f4f7fb;
+  color: #1f2937;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+header {
+  padding: 1.5rem;
+  background-color: #17324d;
+  color: #ffffff;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 1rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+nav a {
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  background-color: #315b7d;
+  text-decoration: underline;
+}
+
+main {
+  width: min(900px, 92%);
+  margin: 2rem auto;
+}
+
+section {
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  border: 1px solid #d4dce5;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+h2 {
+  color: #17324d;
+}
+
+a {
+  color: #075a9c;
+}
+
+.chart-container {
+  position: relative;
+  width: 100%;
+  max-width: 700px;
+  height: 350px;
+  margin: 1rem auto;
+}
+
+footer {
+  padding: 1rem;
+  background-color: #e4ebf2;
+  color: #374151;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 1rem;
+  }
+
+  .chart-container {
+    height: 280px;
+  }
+}
